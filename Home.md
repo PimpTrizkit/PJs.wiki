@@ -19,3 +19,5 @@ NOTE: None of these functions (files) are meant to be linked in separately. They
 NOTE: I have used all of these functions in various situations and feel good about their performance. But, I have not fully added all practical features yet, nor tested in all relevant situations. Please feel free to chime in.
 
 Also, this list is still incomplete.
+
+( Goto: [Table of Contents](https://github.com/PimpTrizkit/PJs/wiki/1)-Table-of-Contents) )
