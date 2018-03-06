@@ -13,6 +13,8 @@ As you can see, a number of the functions are simple. For these, the real work w
 * *Formalizing standards*
 * *Some of these are old and might have already been incorporated into newer javascript standards (excluding aliases).*
 * *Debuging/Testing/Refining*
+* *More quick and simple features and versatility improvements*
+
 
 NOTE: None of these functions (files) are meant to be linked in separately. They are to be copied and pasted into the `head` of your HTML on a "as desired" basis.
 
