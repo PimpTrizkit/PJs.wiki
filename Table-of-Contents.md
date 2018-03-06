@@ -1,5 +1,3 @@
-<h2>Table of Contents</h2>
-
 * [Create Element - "dcE"](https://github.com/PimpTrizkit/PJs/wiki/Create-Element--(-dcE.js-))
 * [Get Elements by Class Name - "dgCN"&emsp;*(Alias)*](#get-elements-by-class-name--dgcnjs)
 * [Get First Element by Class Name - "dgCNz"&emsp;*(Alias)*](#get-first-element-by-class-name--dgcnzjs)
