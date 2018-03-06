@@ -1,4 +1,4 @@
-[Back to Table of Contents](https://github.com/PimpTrizkit/PJs/wiki/1.-Table-of-Contents)
+[Back to Table of Contents](https://github.com/PimpTrizkit/PJs/wiki/1)-Table-of-Contents)
 
 &emsp;&emsp;&emsp;&emsp;*"You Gotta Have Class." - PT*
 
